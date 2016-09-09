@@ -1,4 +1,4 @@
-ScreenSelectMusic
+### ScreenSelectMusic
 
 This screen lists all the songs you have in your StepMania directory. Various features of the menu are listed below:
 
